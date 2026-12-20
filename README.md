@@ -31,7 +31,7 @@
         <source media="(prefers-color-scheme: light)" srcset="./assets/header-2-light.svg" />
         <img alt="token-trace" src="./assets/header-2-light.svg" width="100%" height="48" />
       </picture></a>
-      <p align="center"><img src="./demos/cards/token-trace-1x.gif" alt="" width="18" height="18" align="absmiddle" /> <a href="https://github.com/The-garden-of-sinner/token-trace"><b>token-trace</b></a> 📊 &nbsp;&nbsp; <sub>⭐ 4</sub></p>
+      <p align="center"><img src="./demos/cards/token-trace-1x.gif" alt="" width="18" height="18" align="absmiddle" /> <a href="https://github.com/The-garden-of-sinner/token-trace"><b>token-trace</b></a> 📊 &nbsp;&nbsp; <sub>⭐ 5</sub></p>
       <hr />
       <p align="center"><sub>A lightweight telemetry tool that makes LLM API calls less of a black box.</sub></p>
       <p align="center"><sub><code>Harness</code> · <code>Context Analysis</code><br />&nbsp;</sub></p>

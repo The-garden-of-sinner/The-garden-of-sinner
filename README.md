@@ -42,7 +42,7 @@
         <source media="(prefers-color-scheme: light)" srcset="./assets/header-3-light.svg" />
         <img alt="SuperV-cliphist" src="./assets/header-3-light.svg" width="100%" height="48" />
       </picture></a>
-      <p align="center"><img src="./demos/cards/superv-1x.gif" alt="" width="18" height="18" align="absmiddle" /> <a href="https://github.com/The-garden-of-sinner/SuperV-cliphist"><b>SuperV-cliphist</b></a> 📋 &nbsp;&nbsp; <sub>⭐ 3</sub></p>
+      <p align="center"><img src="./demos/cards/superv-1x.gif" alt="" width="18" height="18" align="absmiddle" /> <a href="https://github.com/The-garden-of-sinner/SuperV-cliphist"><b>SuperV-cliphist</b></a> 📋 &nbsp;&nbsp; <sub>⭐ 4</sub></p>
       <hr />
       <p align="center"><sub>Super+V clipboard history for Linux &amp; KylinOS: text, rich text, images and files.</sub></p>
       <p align="center"><sub><code>Clipboard History</code> · <code>Kylin Desktop</code><br />&nbsp;</sub></p>
